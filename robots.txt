@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aga7474.github.io/sitemap.xml
