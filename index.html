@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Gamal | Software Developer</title>
+<meta name="description" content="Ahmed Gamal, Computer Science graduate and software developer. C++, C#, Python, SQL, web and database systems.">
+<style>
+:root{--bg:#070a14;--bg2:#0d1222;--card:rgba(255,255,255,.04);--line:rgba(255,255,255,.09);--tx:#e8ecf6;--mut:#98a2bd;--a:#6ea8ff;--b:#a78bfa;--c:#34d6c0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.65;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(60rem 40rem at 15% -10%,rgba(110,168,255,.18),transparent 60%),radial-gradient(50rem 36rem at 95% 10%,rgba(167,139,250,.16),transparent 60%),radial-gradient(40rem 30rem at 50% 110%,rgba(52,214,192,.09),transparent 60%)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;backdrop-filter:blur(14px);background:rgba(7,10,20,.72);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;letter-spacing:.2px;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--a),var(--b));display:grid;place-items:center;font-style:normal;font-size:13px;color:#fff}
+.links{display:flex;gap:4px}
+.links a{padding:7px 12px;border-radius:9px;color:var(--mut);font-size:14px;font-weight:500;transition:.2s}
+.links a:hover{color:#fff;background:var(--card)}
+.burger{display:none;background:none;border:1px solid var(--line);color:#fff;border-radius:9px;padding:6px 11px;font-size:18px;cursor:pointer}
+section{padding:92px 0}
+h2{font-size:clamp(26px,4vw,36px);font-weight:800;letter-spacing:-.5px;margin-bottom:10px}
+.eyebrow{color:var(--a);font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+.sub{color:var(--mut);max-width:620px;margin-bottom:40px}
+.grad{background:linear-gradient(120deg,var(--a),var(--b) 55%,var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:110px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);padding:6px 14px;border-radius:99px;font-size:13px;color:var(--mut);margin-bottom:22px}
+.pill b{width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px rgba(52,214,192,.18)}
+h1{font-size:clamp(40px,7vw,72px);line-height:1.05;font-weight:900;letter-spacing:-1.5px;margin-bottom:14px}
+.role{font-size:clamp(18px,2.4vw,24px);color:#c9d2ea;margin-bottom:18px;font-weight:500}
+.lead{color:var(--mut);max-width:560px;margin-bottom:30px;font-size:17px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:13px 24px;border-radius:12px;font-weight:700;font-size:15px;border:1px solid transparent;transition:.2s;cursor:pointer;display:inline-block;font-family:inherit}
+.btn.p{background:linear-gradient(120deg,#4f8cff,#8b5cf6);color:#fff;box-shadow:0 10px 30px -10px rgba(99,102,241,.7)}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 14px 34px -8px rgba(99,102,241,.85)}
+.btn.s{border-color:var(--line);background:var(--card);color:var(--tx)}
+.btn.s:hover{border-color:var(--a);color:#fff}
+.code{border:1px solid var(--line);border-radius:18px;background:rgba(13,18,34,.85);box-shadow:0 30px 70px -30px rgba(0,0,0,.8);overflow:hidden;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px}
+.code .bar{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.code .bar span{width:11px;height:11px;border-radius:50%;background:#ff5f57}
+.code .bar span:nth-child(2){background:#febc2e}.code .bar span:nth-child(3){background:#28c840}
+.code pre{padding:18px 18px 22px;line-height:1.8;color:#c9d2ea;white-space:pre-wrap}
+.k{color:#c084fc}.s2{color:#7ee0a6}.f{color:#6ea8ff}.c0{color:#64708f}
+/* cards */
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.card{border:1px solid var(--line);background:var(--card);border-radius:18px;padding:26px;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:rgba(110,168,255,.45);background:rgba(255,255,255,.06)}
+.ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:15px;color:#bcd2ff;letter-spacing:.5px;background:linear-gradient(135deg,rgba(110,168,255,.22),rgba(167,139,250,.22));margin-bottom:16px;font-size:20px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{color:var(--mut);font-size:15px}
+.about{display:grid;grid-template-columns:1.3fr .7fr;gap:30px}
+.about p{color:#c0c9e0;margin-bottom:16px;font-size:16.5px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1px solid var(--line);background:var(--card);padding:9px 15px;border-radius:99px;font-size:14px;font-weight:500}
+.chip:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--c);margin-right:9px}
+.timeline{border-left:2px solid var(--line);padding-left:26px;position:relative}
+.tl{position:relative;margin-bottom:28px}
+.tl:before{content:"";position:absolute;left:-34px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--a);box-shadow:0 0 0 5px rgba(110,168,255,.18)}
+.tl small{color:var(--a);font-weight:700;letter-spacing:1px;font-size:12px;text-transform:uppercase}
+.tl h3{font-size:20px;margin:4px 0}
+.tl p,.tl li{color:var(--mut);font-size:15px}
+.tl ul{margin:10px 0 0 18px}
+/* skills */
+.skill{margin-bottom:20px}
+.skill div.t{display:flex;justify-content:space-between;font-weight:600;font-size:15px;margin-bottom:8px}
+.skill div.t span{color:var(--mut);font-weight:500}
+.track{height:9px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden}
+.fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--a),var(--b));transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:4px 11px;border-radius:99px;background:rgba(110,168,255,.12);color:#a9c8ff;margin:12px 6px 0 0}
+.meta{color:var(--mut);font-size:14px;margin-top:10px}.meta b{color:#c9d2ea}
+/* contact */
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px}
+.row{display:flex;gap:14px;align-items:center;border:1px solid var(--line);background:var(--card);padding:16px 18px;border-radius:14px;margin-bottom:12px;transition:.2s}
+.row:hover{border-color:var(--a)}
+.row .ico{margin:0;flex:none}
+.row small{display:block;color:var(--mut);font-size:12px}
+.row span{font-weight:600;word-break:break-all}
+form{border:1px solid var(--line);background:var(--card);border-radius:18px;padding:26px}
+label{display:block;font-size:13px;font-weight:600;color:#c9d2ea;margin:0 0 6px}
+input,textarea{width:100%;background:rgba(7,10,20,.7);border:1px solid var(--line);border-radius:11px;color:#fff;padding:12px 14px;font:inherit;margin-bottom:16px;outline:none;transition:.2s}
+input:focus,textarea:focus{border-color:var(--a);box-shadow:0 0 0 4px rgba(110,168,255,.15)}
+textarea{min-height:130px;resize:vertical}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--mut);font-size:14px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(max-width:860px){.hero .wrap,.about,.contact{grid-template-columns:1fr}.g3{grid-template-columns:1fr 1fr}.code{display:none}.links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:#0b1020;padding:12px;border-bottom:1px solid var(--line)}.links.open{display:flex}.burger{display:block}section{padding:70px 0}}
+@media(max-width:560px){.g3,.g2{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+  <meta name="twitter:card" content="summary_large_image">
+<body>
+<nav><div class="wrap">
+  <a href="#home" class="logo"><i>AG</i>Ahmed Gamal</a>
+  <div class="links" id="links">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </div>
+  <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+</div></nav>
+<header class="hero" id="home"><div class="wrap">
+  <div>
+    <div class="pill"><b></b>Open to new projects and opportunities</div>
+    <h1>Hi, I'm <span class="grad">Ahmed Gamal</span></h1>
+    <p class="role">Software Developer &amp; Computer Science Graduate</p>
+    <p class="lead">I build simple, fast software with C++, C#, Python and SQL, from database systems to web applications.</p>
+    <div class="btns"><a class="btn p" href="#projects">View My Work</a><a class="btn s" href="#contact">Get In Touch</a><a class="btn s" href="https://github.com/AGA7474" target="_blank" rel="noopener">GitHub</a></div>
+  </div>
+  <div class="code" aria-hidden="true">
+    <div class="bar"><span></span><span></span><span></span></div>
+<pre><span class="c0">// ahmed.cs</span>
+<span class="k">var</span> <span class="f">ahmed</span> = <span class="k">new</span> Developer {
+  Degree  = <span class="s2">"BSc Computer Science"</span>,
+  Uni     = <span class="s2">"Assiut University"</span>,
+  Stack   = [<span class="s2">"C++"</span>, <span class="s2">"C#"</span>, <span class="s2">"Python"</span>, <span class="s2">"SQL"</span>],
+  Focus   = <span class="s2">"Backend &amp; Databases"</span>,
+  Available = <span class="k">true</span>
+};</pre>
+  </div>
+</div></header>
+<section id="about"><div class="wrap">
+  <div class="eyebrow rv">About</div>
+  <h2 class="rv">Problem solver who loves clean code</h2>
+  <p class="sub rv">Computer Science graduate and software engineer.</p>
+  <div class="about rv">
+    <div>
+      <p>I am Ahmed Gamal, a Computer Science graduate and software engineer. I love coding and problem-solving, and I have learned C++, C#, Python, and SQL. I have worked on projects like databases, web apps, and optimization programs.</p>
+      <p>I create solutions that are simple and fast. I also know about back-end systems and application design. Check out my portfolio to see my work for yourself!</p>
+    </div>
+    <div>
+      <div class="chips"><span class="chip">Computer Science Graduate</span><span class="chip">Software Engineer</span><span class="chip">Problem Solver</span><span class="chip">Full-Stack Developer</span></div>
+    </div>
+  </div>
+  <div class="timeline rv" style="margin-top:50px">
+    <div class="tl"><small>2021 - 2025</small><h3>Bachelor's Degree in Computer Science</h3><p>Faculty of Computers and Information, Assiut University</p>
+      <ul><li><b>Core training:</b> C++, C#, Python, SQL and web development</li><li><b>Focus areas:</b> Software Engineering, Database Systems, Web Development, Algorithm Design</li></ul></div>
+  </div>
+</div></section>
+<section id="skills"><div class="wrap">
+  <div class="eyebrow rv">Skills</div>
+  <h2 class="rv">What I work with</h2>
+  <p class="sub rv">I build custom software using C++, C#, Python, and SQL, with experience in web and database systems.</p>
+  <div class="grid g2 rv" id="skillgrid">
+    <div class="skill"><div class="t">C++<span>96%</span></div><div class="track"><div class="fill" data-w="96"></div></div></div>
+    <div class="skill"><div class="t">C#<span>94%</span></div><div class="track"><div class="fill" data-w="94"></div></div></div>
+    <div class="skill"><div class="t">Database Systems<span>93%</span></div><div class="track"><div class="fill" data-w="93"></div></div></div>
+    <div class="skill"><div class="t">SQL<span>94%</span></div><div class="track"><div class="fill" data-w="94"></div></div></div>
+    <div class="skill"><div class="t">Web Development<span>91%</span></div><div class="track"><div class="fill" data-w="91"></div></div></div>
+    <div class="skill"><div class="t">Python<span>91%</span></div><div class="track"><div class="fill" data-w="91"></div></div></div>
+  </div>
+</div></section>
+<section id="experience"><div class="wrap">
+  <div class="eyebrow rv">Experience</div>
+  <h2 class="rv">Training and certificates</h2>
+  <p class="sub rv">Where I am learning now and what I have completed.</p>
+  <div class="timeline rv">
+    <div class="tl"><small>Current</small><h3>ITI Scholarship, .NET Track</h3><p>Currently enrolled in a 9-month scholarship program at ITI on the .NET track.</p></div>
+    <div class="tl"><small>November 2026</small><h3>iSchool, Certificate of Completion</h3><p>Completed the 2026 Intake as a tutor at iSchool. Certificate dated 14 Nov 2026.</p></div>
+    <div class="tl"><small>June to December 2025</small><h3>Digital Egypt Pioneers Program (DEPI)</h3><p>Software Development, Full Stack .NET Web Developer track. Completed and awarded a Certificate of Achievement for core learning outcomes. Program sponsored by Egypt's Ministry of Communications and Information Technology.</p></div>
+    <div class="tl"><small>University &amp; personal</small><h3>Software Development Projects</h3>
+      <ul><li>Developed database management systems and optimization tools during university projects</li><li>Built web applications and back-end systems using C#, .NET, and SQL</li><li>Created automated solutions and problem-solving algorithms</li><li>Designed and implemented efficient database schemas</li></ul></div>
+  </div>
+</div></section>
+<section id="services"><div class="wrap">
+  <div class="eyebrow rv">Services</div>
+  <h2 class="rv">How I can help</h2>
+  <p class="sub rv">Small, clearly scoped jobs and bigger builds. Message me with what you need and I reply with a plan and timeline.</p>
+  <div class="grid g3">
+    <div class="card rv"><div class="ico">01</div><h3>C# / .NET Applications</h3><p>Desktop and console apps in C# and .NET with clean, object-oriented code.</p></div>
+    <div class="card rv"><div class="ico">02</div><h3>Python Automation &amp; Scraping</h3><p>Scripts that automate repetitive work and collect data for you.</p></div>
+    <div class="card rv"><div class="ico">03</div><h3>Websites &amp; Landing Pages</h3><p>Simple responsive sites and landing pages in HTML, CSS and JavaScript.</p></div>
+    <div class="card rv"><div class="ico">04</div><h3>REST APIs (ASP.NET Core)</h3><p>Backend APIs with CRUD endpoints, built on ASP.NET Core.</p></div>
+    <div class="card rv"><div class="ico">05</div><h3>ASP.NET Core MVC Web Apps</h3><p>Database-driven web apps with pages, forms and login.</p></div>
+    <div class="card rv"><div class="ico">06</div><h3>Windows Desktop Systems</h3><p>Management systems for Windows with screens, data entry and reports.</p></div>
+    <div class="card rv"><div class="ico">07</div><h3>Telegram &amp; Discord Bots</h3><p>Bots in Python that answer, notify and automate tasks.</p></div>
+    <div class="card rv"><div class="ico">08</div><h3>SQL Queries &amp; Procedures</h3><p>Queries, stored procedures and schema design for SQL Server.</p></div>
+    <div class="card rv"><div class="ico">09</div><h3>Excel / CSV to SQL Migration</h3><p>Move spreadsheet data into a clean SQL Server database.</p></div>
+    <div class="card rv"><div class="ico">10</div><h3>Excel Cleanup &amp; Dashboards</h3><p>Tidy messy sheets and build clear dashboards.</p></div>
+    <div class="card rv"><div class="ico">11</div><h3>Bug Fixing</h3><p>Find and fix errors in existing code.</p></div>
+    <div class="card rv"><div class="ico">12</div><h3>Code Review &amp; Refactoring</h3><p>Review your code and make it cleaner and easier to maintain.</p></div>
+    <div class="card rv"><div class="ico">13</div><h3>Unit Tests</h3><p>Unit tests with xUnit (C#) and pytest (Python).</p></div>
+    <div class="card rv"><div class="ico">14</div><h3>Git &amp; GitHub Help</h3><p>Set up repositories, branches and workflow.</p></div>
+    <div class="card rv"><div class="ico">15</div><h3>Algorithms &amp; Codeforces Coaching</h3><p>Problem-solving practice and explanations.</p></div>
+    <div class="card rv"><div class="ico">16</div><h3>Programming Tutoring</h3><p>C++, C#, Python, SQL, OOP and data structures for beginners and intermediates.</p></div>
+    <div class="card rv"><div class="ico">17</div><h3>C++ Help</h3><p>Explanations and solutions for C++ problems.</p></div>
+    <div class="card rv"><div class="ico">18</div><h3>Technical Documentation</h3><p>Clear documentation for your code and projects.</p></div>
+  </div>
+</div></section>
+<section id="projects"><div class="wrap">
+  <div class="eyebrow rv">Projects</div>
+  <h2 class="rv">Selected work</h2>
+  <p class="sub rv">Open-source work on GitHub and university projects.</p>
+  <div class="grid g2">
+    <div class="card rv"><div class="ico">01</div><h3>Asynchronous Socket Chat</h3><p>A professional multi-client chat system built with C# and .NET 8, using asynchronous programming and an event-driven architecture.</p><p class="meta"><a href="https://github.com/AGA7474/Asynchronous-Socket-Chat" target="_blank" rel="noopener" style="color:var(--a);font-weight:700">View on GitHub &rarr;</a></p><span class="tag">C#</span><span class="tag">.NET 8</span><span class="tag">Sockets</span><span class="tag">Async</span></div>
+    <div class="card rv"><div class="ico">02</div><h3>Library Management System</h3><p>A C# console application for library management, with advanced OOP principles, LINQ queries and a Singleton for state persistence.</p><p class="meta"><a href="https://github.com/AGA7474/Library-Management-System-Advanced-OOP" target="_blank" rel="noopener" style="color:var(--a);font-weight:700">View on GitHub &rarr;</a></p><span class="tag">C#</span><span class="tag">OOP</span><span class="tag">LINQ</span></div>
+    <div class="card rv"><div class="ico">03</div><h3>Vehicle Parking Management</h3><p>A console-based C# application for parking operations: vehicle registration, slot allocation, ticket generation and fee calculation.</p><p class="meta"><a href="https://github.com/AGA7474/Vehicle-Parking-Management-System" target="_blank" rel="noopener" style="color:var(--a);font-weight:700">View on GitHub &rarr;</a></p><span class="tag">C#</span><span class="tag">OOP</span></div>
+    <div class="card rv"><div class="ico">04</div><h3>Email Spam Classification</h3><p>A machine learning notebook that classifies emails as spam or not spam.</p><p class="meta"><a href="https://github.com/AGA7474/Email-Spam" target="_blank" rel="noopener" style="color:var(--a);font-weight:700">View on GitHub &rarr;</a></p><span class="tag">Python</span><span class="tag">Jupyter Notebook</span></div>
+    <div class="card rv"><div class="ico">05</div><h3>Car Booking System</h3><p>A car booking management system built with Object-Oriented Programming. Vehicle management, reservations, customers and booking analytics.</p><span class="tag">C++</span><span class="tag">OOP</span><span class="tag">Database</span></div>
+    <div class="card rv"><div class="ico">06</div><h3>Database Optimization Tools</h3><p>Utilities built in university coursework that analyze query performance and suggest improvements.</p><span class="tag">SQL</span><span class="tag">C#</span><span class="tag">.NET</span></div>
+  </div>
+</div></section>
+<section id="contact"><div class="wrap">
+  <div class="eyebrow rv">Contact</div>
+  <h2 class="rv">Let's connect</h2>
+  <p class="sub rv">I'm always interested in new opportunities and exciting projects. Whether you need a custom software solution, database optimization, or want to discuss a collaboration, I'd love to hear from you.</p>
+  <div class="contact rv">
+    <div>
+      <a class="row" href="tel:+201064937645"><div class="ico">Tel</div><div><small>Phone</small><span>01064937645</span></div></a>
+      <a class="row" href="https://wa.me/201064937645" target="_blank" rel="noopener"><div class="ico">WA</div><div><small>WhatsApp</small><span>Message me</span></div></a>
+      <a class="row" href="https://github.com/AGA7474" target="_blank" rel="noopener"><div class="ico">GH</div><div><small>GitHub</small><span>github.com/AGA7474</span></div></a>
+      <a class="row" href="mailto:ahmedgma1234512345@gmail.com"><div class="ico">@</div><div><small>Email</small><span>ahmedgma1234512345@gmail.com</span></div></a>
+    </div>
+    <form id="f">
+      <label for="n">Name</label><input id="n" required autocomplete="name">
+      <label for="e">Email</label><input id="e" type="email" required autocomplete="email">
+      <label for="m">Message</label><textarea id="m" required></textarea>
+      <button class="btn p" type="submit" style="width:100%">Send Message</button>
+    </form>
+  </div>
+</div></section>
+<footer><div class="wrap">&copy; 2026 Ahmed Gamal. All rights reserved.</div></footer>
+<script>
+const links=document.getElementById('links');
+document.getElementById('burger').onclick=()=>links.classList.toggle('open');
+links.querySelectorAll('a').forEach(a=>a.onclick=()=>links.classList.remove('open'));
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');x.target.querySelectorAll&&x.target.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%');io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+document.getElementById('f').onsubmit=ev=>{ev.preventDefault();
+ const n=encodeURIComponent('Portfolio message from '+document.getElementById('n').value);
+ const b=encodeURIComponent(document.getElementById('m').value+'\n\nFrom: '+document.getElementById('n').value+' <'+document.getElementById('e').value+'>');
+ location.href='mailto:ahmedgma1234512345@gmail.com?subject='+n+'&body='+b};
+</script>
+</body>
+</html>
