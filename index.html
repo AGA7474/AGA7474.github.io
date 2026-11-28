@@ -159,6 +159,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:v
 @media(max-width:560px){.g3,.g2{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 .avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--line);margin-bottom:18px;display:block}
+.expand-btn{margin-top:20px}
+.collapse-body{margin-top:6px}
 /* whatsapp chat */
 .wa-big{margin-bottom:22px;text-align:center}
 .wa-big .btn{padding:15px 34px;font-size:16px}
@@ -246,6 +248,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:v
 <section id="services"><div class="wrap">
   <div class="eyebrow rv">Services</div>
   <h2 class="rv">How I can help</h2>
+  <button class="btn s expand-btn" type="button" data-target="services" aria-expanded="false" aria-controls="services-body">Show services</button>
+  <div class="collapse-body" id="services-body" hidden>
   <p class="sub rv">Small, clearly scoped jobs and bigger builds. Message me with what you need and I reply with a plan and timeline.</p>
   <div class="grid g3">
     <div class="card rv"><div class="ico">01</div><h3>ASP.NET Core MVC Web Apps</h3><p>Database-driven web apps with pages, forms and login.</p></div>
@@ -268,10 +272,12 @@ footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:v
     <div class="card rv"><div class="ico">18</div><h3>Technical Documentation</h3><p>Clear documentation for your code and projects.</p></div>
   </div>
   <p class="sub rv" style="margin-top:26px">Not sure which one fits? <a href="https://wa.me/201064937645" target="_blank" rel="noopener" style="color:var(--a);font-weight:700">Chat on WhatsApp</a> and I will point you in the right direction.</p>
-  </div></section>
-<section id="projects"><div class="wrap">
+  </div>
+</div></section><section id="projects"><div class="wrap">
   <div class="eyebrow rv">Projects</div>
   <h2 class="rv">Selected work</h2>
+  <button class="btn s expand-btn" type="button" data-target="projects" aria-expanded="false" aria-controls="projects-body">Show projects</button>
+  <div class="collapse-body" id="projects-body" hidden>
   <p class="sub rv">Open-source work on GitHub and university projects.</p>
   <div class="grid g2">
     <div class="card rv"><div class="ico">01</div><h3>Asynchronous Socket Chat</h3><p>A professional multi-client chat system built with C# and .NET 8, using asynchronous programming and an event-driven architecture.</p><p class="meta"><a href="https://github.com/AGA7474/Asynchronous-Socket-Chat" target="_blank" rel="noopener" style="color:var(--a);font-weight:700">View on GitHub &rarr;</a></p><span class="tag">C#</span><span class="tag">.NET 8</span><span class="tag">Sockets</span><span class="tag">Async</span></div>
@@ -280,8 +286,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:v
     <div class="card rv"><div class="ico">04</div><h3>Email Spam Classification</h3><p>A machine learning notebook that classifies emails as spam or not spam.</p><p class="meta"><a href="https://github.com/AGA7474/Email-Spam" target="_blank" rel="noopener" style="color:var(--a);font-weight:700">View on GitHub &rarr;</a></p><span class="tag">Python</span><span class="tag">Jupyter Notebook</span></div>
     <div class="card rv"><div class="ico">05</div><h3>Database Optimization Tools</h3><p>Utilities built in university coursework that analyze query performance and suggest improvements.</p><p class="meta">Academic project, code available on request.</p><span class="tag">SQL</span><span class="tag">C#</span><span class="tag">.NET</span></div>
   </div>
-</div></section>
-<section id="faq"><div class="wrap">
+</div>
+</div></section><section id="faq"><div class="wrap">
   <div class="eyebrow rv">FAQ</div>
   <h2 class="rv">Questions people ask</h2>
   <p class="sub rv">Short answers to what people usually want to know before they message me.</p>
@@ -326,6 +332,35 @@ document.getElementById('f').onsubmit=ev=>{ev.preventDefault();
  const n=encodeURIComponent('Portfolio message from '+document.getElementById('n').value);
  const b=encodeURIComponent(document.getElementById('m').value+'\n\nFrom: '+document.getElementById('n').value+' <'+document.getElementById('e').value+'>');
  location.href='mailto:ahmedgma1234512345@gmail.com?subject='+n+'&body='+b};
+</script>
+<script>
+(function(){
+  var panels={services:'services-body',projects:'projects-body'};
+  function set(id,open){
+    var body=document.getElementById(panels[id]); var sec=document.getElementById(id);
+    if(!body||!sec) return;
+    body.hidden=!open;
+    var btn=sec.querySelector('.expand-btn');
+    if(btn){btn.setAttribute('aria-expanded',open?'true':'false');btn.textContent=(open?'Hide ':'Show ')+id;}
+    if(open){sec.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')});}
+  }
+  document.querySelectorAll('.expand-btn').forEach(function(b){
+    b.addEventListener('click',function(){
+      var id=b.getAttribute('data-target');
+      var body=document.getElementById(panels[id]);
+      set(id, body.hidden);
+    });
+  });
+  document.querySelectorAll('a[href="#services"],a[href="#projects"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var id=a.getAttribute('href').slice(1);
+      set(id,true);
+      var sec=document.getElementById(id);
+      if(sec){e.preventDefault();sec.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'','#'+id);}
+    });
+  });
+  if(location.hash==='#services'||location.hash==='#projects'){set(location.hash.slice(1),true);}
+})();
 </script>
 </body>
 </html>
